@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web3 Wallet Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" id="loginCard">
+      <h1>Web3 Wallet Demo</h1>
+      <p class="subtitle">Create a wallet, log in, and explore the dashboard.</p>
+      <label for="username">Wallet name</label>
+      <input id="username" type="text" placeholder="Enter a wallet name" autocomplete="username" />
+      <label for="pin">PIN</label>
+      <input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="4-digit PIN" autocomplete="current-password" />
+      <div class="button-row">
+        <button id="createBtn">Create wallet</button>
+        <button id="loginBtn">Log in</button>
+      </div>
+      <p id="message" class="message"></p>
+      <div class="dial" id="dial"></div>
+    </section>
+
+    <section class="card hidden" id="dashboard">
+      <div class="dashboard-header">
+        <div>
+          <p class="label">Wallet</p>
+          <h2 id="dashWalletName"></h2>
+        </div>
+        <div class="stamp" id="stamp">SEALED</div>
+      </div>
+      <div class="field-block">
+        <p class="label">Address</p>
+        <p id="dashAddress" class="field"></p>
+      </div>
+      <div class="field-block">
+        <p class="label">Balance</p>
+        <p id="dashBalance" class="field"></p>
+      </div>
+      <button id="lockBtn" class="wide">Lock wallet</button>
+    </section>
+  </main>
+
+  <script src="wallet.js"></script>
+</body>
+</html>

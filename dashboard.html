@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Dashboard</title>
+	<link rel="stylesheet" href="styles.css">
+	<link
+		rel="stylesheet"
+		href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<div id="dashboard" class="dashboard">
+	<div class="topbar">
+		<h1>WEB3 WALLET</h1>
+		<button onclick="lockWallet()" class="logout">
+			<i class="fa-solid fa-right-from-bracket"></i>
+			Logout
+		</button>
+	</div>
+	<div class="wallet-card">
+		<h2 id="dashWalletName">
+			Wallet
+		</h2>
+		<p class="address">
+			<span>Address</span>
+			<br>
+			<span id="dashAddress"></span>
+		</p>
+		<div class="balance">
+			<p>Total Balance</p>
+			<h1>
+				<span id="dashBalance">0.0000</span>
+				ETH
+			</h1>
+		</div>
+	</div>
+	<div class="actions">
+		<button id="depositBtn">
+			<i class="fa-solid fa-arrow-down"></i>
+			Deposit
+		</button>
+		<button id="sendBtn">
+			<i class="fa-solid fa-paper-plane"></i>
+			Send
+		</button>
+		<button id="receiveBtn">
+			<i class="fa-solid fa-wallet"></i>
+			Receive
+		</button>
+		<button id="historyBtn">
+			<i class="fa-solid fa-clock-rotate-left"></i>
+			History
+		</button>
+	</div>
+	<div style="margin-top:0.6rem; display:flex; gap:0.6rem;">
+		<button id="exportBtn">Export</button>
+		<button id="importBtn">Import</button>
+		<input id="importFile" type="file" accept="application/json" style="display:none" />
+		<button id="deleteBtn" style="margin-left:auto; background:#ff6b6b; color:white;">Delete Wallet</button>
+	</div>
+	<div class="portfolio">
+		<h2>Portfolio</h2>
+		<p id="portfolioUSD" class="label">Total value: $0.00</p>
+		<table>
+			<tr>
+				<th>Coin</th>
+				<th>Balance</th>
+				<th>USD Value</th>
+			</tr>
+			<tr>
+				<td>BTC</td>
+				<td id="btcBalance">0.00000000</td>
+				<td id="btcUSD">$0.00</td>
+			</tr>
+			<tr>
+				<td>ETH</td>
+				<td id="ethBalance">0.0000</td>
+				<td id="ethUSD">$0.00</td>
+			</tr>
+			<tr>
+				<td>SOL</td>
+				<td id="solBalance">0.00</td>
+				<td id="solUSD">$0.00</td>
+			</tr>
+			<tr>
+				<td>USDT</td>
+				<td id="usdtBalance">0.00</td>
+				<td id="usdtUSD">$0.00</td>
+			</tr>
+		</table>
+	</div>
+	<div class="transactions">
+		<h2>
+			Recent Transactions
+		</h2>
+		<div id="transactionList">
+			<p>No transactions yet.</p>
+		</div>
+	</div>
+</div>
+<div id="stamp">
+	WALLET CREATED
+</div>
+<script src="auth.js"></script>
+<script src="wallet.js"></script>
+<script src="prices.js"></script>
+</body>
+</html>
